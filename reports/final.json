@@ -1,0 +1,69 @@
+{
+  "settings": {
+    "seed": 42,
+    "split_seed": 2026,
+    "model_type": "logreg",
+    "threshold": 0.26,
+    "logreg_c": 0.1
+  },
+  "data_fingerprint": "ca7424f21aeabc7fbb4be7d47b4c0900480ebc22ffcbf423baac608abaf94fc7",
+  "note": "Test rows scored once, for the chosen model, after the choice.",
+  "val": {
+    "average_precision": 0.7529,
+    "roc_auc": 0.8929,
+    "brier": 0.1108,
+    "accuracy": 0.7983,
+    "recall": 0.8013,
+    "precision": 0.5708,
+    "f1": 0.6667,
+    "threshold": 0.26,
+    "tp": 242,
+    "fp": 182,
+    "fn": 60,
+    "tn": 716
+  },
+  "test": {
+    "average_precision": 0.7497,
+    "roc_auc": 0.9037,
+    "brier": 0.108,
+    "accuracy": 0.8117,
+    "recall": 0.8344,
+    "precision": 0.5888,
+    "f1": 0.6904,
+    "threshold": 0.26,
+    "tp": 252,
+    "fp": 176,
+    "fn": 50,
+    "tn": 722
+  },
+  "baseline": {
+    "val": {
+      "average_precision": 0.2517,
+      "roc_auc": 0.5,
+      "brier": 0.2517,
+      "accuracy": 0.7483,
+      "recall": 0.0,
+      "precision": 0.0,
+      "f1": 0.0,
+      "threshold": 0.26,
+      "tp": 0,
+      "fp": 0,
+      "fn": 302,
+      "tn": 898
+    },
+    "test": {
+      "average_precision": 0.2517,
+      "roc_auc": 0.5,
+      "brier": 0.2517,
+      "accuracy": 0.7483,
+      "recall": 0.0,
+      "precision": 0.0,
+      "f1": 0.0,
+      "threshold": 0.26,
+      "tp": 0,
+      "fp": 0,
+      "fn": 302,
+      "tn": 898
+    }
+  }
+}

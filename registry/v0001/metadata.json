@@ -1,0 +1,109 @@
+{
+  "version": "v0001",
+  "params": {
+    "seed": 42,
+    "split_seed": 2026,
+    "model_type": "forest",
+    "threshold": 0.5,
+    "forest_n_estimators": 300,
+    "forest_max_depth": 8,
+    "forest_min_samples_leaf": 5
+  },
+  "selection_metric": "average_precision",
+  "data": {
+    "source": "bike_data.make_station_hours() with default arguments",
+    "n_rows": 6000,
+    "n_train": 3600,
+    "n_val": 1200,
+    "n_test": 1200,
+    "positive_rate": 0.2515,
+    "fingerprint": "ca7424f21aeabc7fbb4be7d47b4c0900480ebc22ffcbf423baac608abaf94fc7",
+    "ranges": {
+      "hour": [
+        5.0,
+        22.0
+      ],
+      "weekday": [
+        0.0,
+        6.0
+      ],
+      "temp_c": [
+        -16.3,
+        49.5
+      ],
+      "rain_mm": [
+        0.0,
+        3.9
+      ],
+      "capacity": [
+        15.0,
+        35.0
+      ],
+      "bikes_now": [
+        0.0,
+        34.0
+      ],
+      "event_nearby": [
+        0.0,
+        1.0
+      ],
+      "minutes_since_restock": [
+        0.0,
+        719.0
+      ]
+    }
+  },
+  "metrics": {
+    "val": {
+      "average_precision": 0.742,
+      "roc_auc": 0.8842,
+      "brier": 0.1141,
+      "accuracy": 0.845,
+      "recall": 0.596,
+      "precision": 0.7377,
+      "f1": 0.6593,
+      "threshold": 0.5,
+      "tp": 180,
+      "fp": 64,
+      "fn": 122,
+      "tn": 834
+    }
+  },
+  "baseline": {
+    "val": {
+      "average_precision": 0.2517,
+      "roc_auc": 0.5,
+      "brier": 0.2517,
+      "accuracy": 0.7483,
+      "recall": 0.0,
+      "precision": 0.0,
+      "f1": 0.0,
+      "threshold": 0.5,
+      "tp": 0,
+      "fp": 0,
+      "fn": 302,
+      "tn": 898
+    }
+  },
+  "note": "Runner-up kept for comparison: a random forest effectively tied with the chosen model on validation. Not shipped.",
+  "seed_summary": {
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "mean": 0.7436,
+    "min": 0.742,
+    "max": 0.7448
+  },
+  "libraries": {
+    "python": "3.12.3",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "gradio": "6.33.0"
+  },
+  "model_file": "model.joblib",
+  "model_sha256": "6b3cf2e155dfb91acc70df8747af925bb3b687c54446eef5fa5f5ab395b42186"
+}
