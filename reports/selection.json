@@ -1,0 +1,149 @@
+{
+  "selection_metric": "average_precision",
+  "data_fingerprint": "ca7424f21aeabc7fbb4be7d47b4c0900480ebc22ffcbf423baac608abaf94fc7",
+  "baseline_val": {
+    "average_precision": 0.2517,
+    "roc_auc": 0.5,
+    "brier": 0.2517,
+    "accuracy": 0.7483,
+    "recall": 0.0,
+    "precision": 0.0,
+    "f1": 0.0,
+    "threshold": 0.5,
+    "tp": 0,
+    "fp": 0,
+    "fn": 302,
+    "tn": 898
+  },
+  "best": "logreg_c0.1",
+  "best_settings": {
+    "seed": 42,
+    "split_seed": 2026,
+    "model_type": "logreg",
+    "threshold": 0.5,
+    "logreg_c": 0.1
+  },
+  "val_average_precision": {
+    "logreg_c0.01": 0.7518,
+    "logreg_c0.1": 0.7529,
+    "logreg_c1": 0.7523,
+    "logreg_c10": 0.7523,
+    "forest_d4": 0.7286,
+    "forest_d8_leaf5": 0.742,
+    "forest_full_leaf10": 0.7315,
+    "forest_full_leaf1": 0.7152
+  },
+  "ties_with_best": {
+    "logreg_c0.01": {
+      "diff_ci95": [
+        -0.0053,
+        0.0076
+      ],
+      "tied": true
+    },
+    "logreg_c1": {
+      "diff_ci95": [
+        -0.0008,
+        0.0024
+      ],
+      "tied": true
+    },
+    "logreg_c10": {
+      "diff_ci95": [
+        -0.0011,
+        0.0024
+      ],
+      "tied": true
+    },
+    "forest_d4": {
+      "diff_ci95": [
+        0.0035,
+        0.0451
+      ],
+      "tied": false
+    },
+    "forest_d8_leaf5": {
+      "diff_ci95": [
+        -0.0061,
+        0.0274
+      ],
+      "tied": true
+    },
+    "forest_full_leaf10": {
+      "diff_ci95": [
+        -0.0025,
+        0.0424
+      ],
+      "tied": true
+    },
+    "forest_full_leaf1": {
+      "diff_ci95": [
+        0.0118,
+        0.0629
+      ],
+      "tied": false
+    }
+  },
+  "seed_summary": {
+    "logreg_c0.1": {
+      "model_type": "logreg",
+      "settings": {
+        "split_seed": 2026,
+        "model_type": "logreg",
+        "logreg_c": 0.1
+      },
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "average_precision": [
+        0.7529,
+        0.7529,
+        0.7529
+      ],
+      "mean": 0.7529,
+      "min": 0.7529,
+      "max": 0.7529
+    },
+    "forest_d8_leaf5": {
+      "model_type": "forest",
+      "settings": {
+        "split_seed": 2026,
+        "model_type": "forest",
+        "forest_n_estimators": 300,
+        "forest_max_depth": 8,
+        "forest_min_samples_leaf": 5
+      },
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "average_precision": [
+        0.742,
+        0.7448,
+        0.7439
+      ],
+      "mean": 0.7436,
+      "min": 0.742,
+      "max": 0.7448
+    }
+  },
+  "target_recall": 0.8,
+  "suggested_threshold": 0.26,
+  "val_at_suggested_threshold": {
+    "average_precision": 0.7529,
+    "roc_auc": 0.8929,
+    "brier": 0.1108,
+    "accuracy": 0.7983,
+    "recall": 0.8013,
+    "precision": 0.5708,
+    "f1": 0.6667,
+    "threshold": 0.26,
+    "tp": 242,
+    "fp": 182,
+    "fn": 60,
+    "tn": 716
+  }
+}
