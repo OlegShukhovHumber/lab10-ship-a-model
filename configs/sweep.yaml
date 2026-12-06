@@ -1,0 +1,29 @@
+# The sweep: each run changes some settings of the --config file.
+# The test rows are never used here.
+target_recall: 0.8 # the warning threshold is set on validation rows for this
+seeds: [42, 43, 44] # the best run of each model type is repeated on these
+runs:
+  - name: logreg_c0.01
+    settings: {model_type: logreg, logreg_c: 0.01}
+  - name: logreg_c0.1
+    settings: {model_type: logreg, logreg_c: 0.1}
+  - name: logreg_c1
+    settings: {model_type: logreg, logreg_c: 1.0}
+  - name: logreg_c10
+    settings: {model_type: logreg, logreg_c: 10.0}
+  - name: forest_d4
+    settings:
+      {model_type: forest, forest_n_estimators: 300, forest_max_depth: 4,
+       forest_min_samples_leaf: 1}
+  - name: forest_d8_leaf5
+    settings:
+      {model_type: forest, forest_n_estimators: 300, forest_max_depth: 8,
+       forest_min_samples_leaf: 5}
+  - name: forest_full_leaf10
+    settings:
+      {model_type: forest, forest_n_estimators: 300, forest_max_depth: null,
+       forest_min_samples_leaf: 10}
+  - name: forest_full_leaf1
+    settings:
+      {model_type: forest, forest_n_estimators: 300, forest_max_depth: null,
+       forest_min_samples_leaf: 1}
