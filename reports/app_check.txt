@@ -1,0 +1,25 @@
+Evidence that the app runs (stationwatch v0002)
+Started from the repository root with:
+  MODEL_ROOT=registry MODEL_VERSION=v0002 python -m stationwatch.serve
+Predictions were sent to the running app with gradio_client (api_name="/predict").
+
+1. Start line printed by the app
+StationWatch serving model v0002 from registry (sha256 eed2b4813eec) on http://127.0.0.1:7860
+* Running on local URL:  http://127.0.0.1:7860
+
+2. One prediction
+Station: Tuesday 08:00, 18 °C, no rain, 23 docks, 2 bikes now, no event,
+300 minutes since the last restock.
+Inputs: hour=8, weekday=1, temp_c=18.0, rain_mm=0.0, capacity=23, bikes_now=2,
+        event_nearby=0, minutes_since_restock=300
+Output:
+Chance of running empty in the next hour: 84.8%
+WARNING: likely to run empty, consider sending a van. (warning threshold 0.26, model v0002)
+
+3. Out-of-range input (same station, hour=3)
+Cannot predict: Hour of day = 3 is outside the range the model was trained on (5 to 22), so it cannot give a trustworthy answer.
+
+4. Start with a version that does not exist
+Command: MODEL_ROOT=registry MODEL_VERSION=v9999 python -m stationwatch.serve
+Cannot start StationWatch: Model version 'v9999' not found in registry. Available: v0001, v0002.
+(exit code 1, no traceback)
