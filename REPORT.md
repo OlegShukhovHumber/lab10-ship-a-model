@@ -12,7 +12,7 @@ always-"no" baseline scores 0.252 on the validation rows. Of eight runs (four
 logistic regressions, four random forests) the best was logistic regression
 C = 0.1 at 0.753. A bootstrap of the differences on the same
 validation rows shows the other logistic regressions and two forests (0.742
-and 0.732) are effectively tied with it, so we cannot claim it is better than
+and 0.730) are effectively tied with it, so we cannot claim it is better than
 them. We broke the tie in favour of the logistic regression: it does not change
 with the seed and is easier to explain. The
 threshold was then set on validation rows to catch at least 80% of empty

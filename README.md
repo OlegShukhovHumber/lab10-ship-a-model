@@ -37,7 +37,15 @@ python -m pytest
 ```
 
 Steps 1 and 2 recreate every file in `reports/` except `app_check.txt` with
-the same numbers (checked: two runs give identical files). They do not touch
+the same numbers (checked: two runs give identical files).
+
+**Platform note.** The numbers in `reports/` come from an Apple Silicon Mac
+(macOS arm64). On an x86 Linux machine the random-forest scores differ in the
+fourth decimal (e.g. 0.7420 instead of 0.7417 for depth 8, leaf 5), because
+floating-point sums in tree building are not identical across CPU types.
+The logistic regressions, the choice, the threshold and every test score are
+identical on both. `registry/v0001` (a forest) was saved on x86 Linux, so its
+card shows 0.742 (mean 0.7436 over seeds) rather than 0.7417 (0.7435). They do not touch
 `registry/`. To save a new version, add `--save` to `final`, or use
 `python -m stationwatch.cli save --config <file>` (validation scores only).
 
@@ -81,15 +89,15 @@ baseline scores 0.252.
 | baseline (always "no") | 0.2517 |
 | logreg C=0.01 / 0.1 / 1 / 10 | 0.7518 / **0.7529** / 0.7523 / 0.7523 |
 | forest depth 4 | 0.7286 |
-| forest depth 8, leaf 5 | 0.7420 |
-| forest full depth, leaf 10 | 0.7315 |
-| forest full depth, leaf 1 | 0.7152 |
+| forest depth 8, leaf 5 | 0.7417 |
+| forest full depth, leaf 10 | 0.7301 |
+| forest full depth, leaf 1 | 0.7155 |
 
 Every run is logged as it happens in `runs/runs.jsonl` (settings, data
 fingerprint, Git commit, validation metrics) and summarised in
 `reports/results.csv`. The best run of each kind was repeated on seeds 42, 43
 and 44: logistic regression C=0.1 scored 0.7529 every time (its fit is
-deterministic), the forest 0.7436 on average (range 0.7420 to 0.7448).
+deterministic), the forest 0.7435 on average (range 0.7417 to 0.7448).
 
 A paired bootstrap of the AP difference on the validation rows
 (`reports/selection.json`) shows the other three logistic regressions and two

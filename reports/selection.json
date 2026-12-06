@@ -29,9 +29,9 @@
     "logreg_c1": 0.7523,
     "logreg_c10": 0.7523,
     "forest_d4": 0.7286,
-    "forest_d8_leaf5": 0.742,
-    "forest_full_leaf10": 0.7315,
-    "forest_full_leaf1": 0.7152
+    "forest_d8_leaf5": 0.7417,
+    "forest_full_leaf10": 0.7301,
+    "forest_full_leaf1": 0.7155
   },
   "ties_with_best": {
     "logreg_c0.01": {
@@ -64,22 +64,22 @@
     },
     "forest_d8_leaf5": {
       "diff_ci95": [
-        -0.0061,
-        0.0274
+        -0.0062,
+        0.028
       ],
       "tied": true
     },
     "forest_full_leaf10": {
       "diff_ci95": [
-        -0.0025,
-        0.0424
+        -0.0021,
+        0.0445
       ],
       "tied": true
     },
     "forest_full_leaf1": {
       "diff_ci95": [
-        0.0118,
-        0.0629
+        0.0114,
+        0.0626
       ],
       "tied": false
     }
@@ -121,12 +121,12 @@
         44
       ],
       "average_precision": [
-        0.742,
+        0.7417,
         0.7448,
         0.7439
       ],
-      "mean": 0.7436,
-      "min": 0.742,
+      "mean": 0.7435,
+      "min": 0.7417,
       "max": 0.7448
     }
   },
