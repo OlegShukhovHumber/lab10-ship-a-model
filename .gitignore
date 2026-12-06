@@ -1,0 +1,21 @@
+# secrets and local settings
+.env
+
+# run log (experiments are summarised in reports/results.csv)
+runs/
+mlruns/
+
+# caches and builds
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+.gradio/
+.ipynb_checkpoints/
+.DS_Store
+
+# registry/ and reports/ are committed on purpose
